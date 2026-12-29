@@ -8292,6 +8292,7 @@ dialog :link {
     display: none;
   }
 }
+/* Hide Attachments */
 #viewAttachments,
 #attachmentsView {
     display: none !important;
