@@ -8292,8 +8292,10 @@ dialog :link {
     display: none;
   }
 }
-/* Hide Attachments */
+/* Hide Attachments and Layers */
 #viewAttachments,
-#attachmentsView {
+#attachmentsView,
+#viewLayers,
+#layersView {
     display: none !important;
 }
